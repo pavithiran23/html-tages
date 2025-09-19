@@ -1,0 +1,124 @@
+HTML Tags and Their Usage
+1. Basic Structure Tags
+
+ <html> → Root element, wraps the whole HTML document.
+
+ <head> → Contains metadata (not visible to user).
+
+ <title> → Sets the page title (shown in browser tab).
+
+ <body> → Contains visible content (text, images, links).
+
+2. Text Formatting Tags
+
+ <h1> to <h6> → Headings (h1 = biggest, h6 = smallest).
+
+ <p> → Paragraphs.
+
+ <br> → Line break.
+
+ <hr> → Horizontal line (divider).
+
+ <b> / <strong> → Bold text (strong = semantic importance).
+
+ <i> / <em> → Italic text (em = emphasized meaning).
+
+ <u> → Underlined text.
+
+ <small> → Smaller text.
+
+ <mark> → Highlighted text.
+
+ <sup> → Superscript (x²).
+
+ <sub> → Subscript (H₂O).
+
+3. Links and Media
+
+ <a href="url"> → Hyperlink.
+
+ <img src="image.jpg" alt="desc"> → Display image.
+
+ <video controls> → Embed video.
+
+ <audio controls> → Embed audio.
+
+ <iframe> → Embed another page/video (e.g., YouTube).
+
+4. Lists
+
+ <ul> → Unordered list (bullets).
+
+ <ol> → Ordered list (numbers).
+
+ <li> → List item.
+
+ <dl> → Definition list.
+
+ <dt> → Definition term.
+
+ <dd> → Definition description.
+
+5. Tables
+
+ <table> → Table container.
+
+ <tr> → Table row.
+
+ <th> → Table header cell (bold + centered).
+
+ <td> → Table data cell.
+
+ <caption> → Table title.
+
+6. Forms
+
+ <form> → Form container.
+
+ <input> → Input field (text, checkbox, radio, etc.).
+
+ <textarea> → Multi-line text box.
+
+ <button> → Clickable button.
+
+ <select> → Dropdown menu.
+
+ <option> → Option inside dropdown.
+
+ <label> → Label for input field.
+
+7. Semantic Tags (HTML5)
+
+ <header> → Top section of a page.
+
+ <nav> → Navigation links.
+
+ <section> → A section of content.
+
+ <article> → Independent article/post.
+
+ <aside> → Sidebar content.
+
+ <footer> → Bottom section of a page.
+
+ <main> → Main content.
+
+ <figure> → Image/illustration container.
+
+ <figcaption> → Caption for figure.
+
+8. Other Useful Tags
+
+ <span> → Inline container (for styling small text parts).
+
+ <div> → Block container (for layout and grouping).
+
+ <meta> → Metadata (charset, viewport, description).
+
+ <link> → Connect external files (CSS, icons).
+
+ <script> → Add JavaScript.
+
+ <style> → Add CSS inside HTML.
+
+ <!DOCTYPE html> → Declares document type (HTML5). 
